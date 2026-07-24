@@ -1,0 +1,20 @@
+{
+  "host": "0.0.0.0",
+  "port": 8000,
+  "default_script_root": "flows",
+  "allowed_script_roots": ["flows"],
+  "engine_executable": "app/RpaEngine.exe",
+  "data_dir": "var/rpa_api",
+  "upload_directories": ["static"],
+  "download_directories": ["static"],
+  "max_upload_size_bytes": 104857600,
+  "max_archive_entries": 10000,
+  "max_extracted_size_bytes": 1073741824,
+  "cancel_grace_seconds": 5,
+  "shutdown_grace_seconds": 15,
+  "job_timeout_seconds": 3600,
+  "max_queue_size": 100,
+  "max_params_rows": 1000,
+  "job_retention_days": 15,
+  "log_retention_days": 15
+}

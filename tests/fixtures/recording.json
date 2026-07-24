@@ -1,0 +1,75 @@
+{
+  "session_id": "20260630_153012_a1b2",
+  "created_at": "2026-06-30T15:30:12+08:00",
+  "env": {"os": "Windows-10-10.0.18363", "screen": [1920, 1080], "primary_dpi": 96, "scale": 1.0, "user": "demo"},
+  "target_app": {"process": "TradeClient.exe", "main_title_re": "行情交易 - 平安证券"},
+  "steps": [
+    {
+      "index": 0, "action": "window_activate", "t_offset_ms": 0,
+      "target": {"window": {"title": "行情交易 - 平安证券", "class_name": "TfrmMain", "process": "TradeClient.exe", "rect": [0, 0, 1920, 1040], "dpi": 96}},
+      "locator_hint": "poor_uia"
+    },
+    {
+      "index": 1, "action": "click", "t_offset_ms": 800,
+      "target": {
+        "window": {"title": "行情交易 - 平安证券", "class_name": "TfrmMain", "process": "TradeClient.exe", "rect": [0, 0, 1920, 1040], "dpi": 96},
+        "control": {"name": "搜索", "control_type": "Button", "auto_id": "btnSearch", "class_name": "TBtn"},
+        "locators": [
+          {"kind": "uia_auto_id", "auto_id": "btnSearch", "control_type": "Button"},
+          {"kind": "uia_props", "control_type": "Button", "name": {"value": "搜索", "match": "eq"}},
+          {"kind": "uia_path", "control_path": [["Pane", 0], ["ToolBar", 0], ["Button", 2]]},
+          {"kind": "image", "template": "ctrl_01.png", "scales": [0.9, 1.0, 1.1], "threshold": 0.88},
+          {"kind": "ocr", "text": "搜索", "match": "contains"},
+          {"kind": "relative_coord", "rx": 0.45, "ry": 0.08, "dpi": 96}
+        ],
+        "raw_coord": [860, 84],
+        "confidence": "high"
+      },
+      "screenshot": "shot_01.png", "control_shot": "ctrl_01.png", "locator_hint": "good_uia"
+    },
+    {
+      "index": 2, "action": "input", "t_offset_ms": 1200, "value": "688697.SH",
+      "input_method": "uia_value",
+      "param": {"is_param": true, "name": "stock_code"},
+      "target": {
+        "window": {"title": "行情交易 - 平安证券", "class_name": "TfrmMain", "process": "TradeClient.exe", "rect": [0, 0, 1920, 1040], "dpi": 96},
+        "control": {"control_type": "Edit", "auto_id": "858852", "class_name": "TRzButtonEdit"},
+        "locators": [
+          {"kind": "uia_auto_id", "auto_id": "858852", "control_type": "Edit"},
+          {"kind": "relative_coord", "rx": 0.3, "ry": 0.08, "dpi": 96}
+        ],
+        "raw_coord": [576, 84],
+        "confidence": "high"
+      }
+    },
+    {"index": 3, "action": "key", "t_offset_ms": 900, "value": "enter"},
+    {
+      "index": 4, "action": "select", "t_offset_ms": 1500, "value": "买入",
+      "target": {
+        "window": {"title": "行情交易 - 平安证券", "class_name": "TfrmMain", "process": "TradeClient.exe", "rect": [0, 0, 1920, 1040], "dpi": 96},
+        "control": {"control_type": "ComboBox", "class_name": "TRzComboBox"},
+        "locators": [
+          {"kind": "uia_props", "control_type": "ComboBox", "name": {"value": "买入", "match": "eq"}},
+          {"kind": "relative_coord", "rx": 0.2, "ry": 0.3, "dpi": 96}
+        ],
+        "raw_coord": [384, 312],
+        "confidence": "medium"
+      }
+    },
+    {"index": 5, "action": "scroll", "t_offset_ms": 700, "scroll": {"dx": 0, "dy": -2, "clicks": 2}, "target": {"raw_coord": [960, 500]}},
+    {
+      "index": 6, "action": "click", "t_offset_ms": 1000,
+      "target": {
+        "window": {"title": "行情交易 - 平安证券", "class_name": "TfrmMain", "process": "TradeClient.exe", "rect": [0, 0, 1920, 1040], "dpi": 96},
+        "control": {"name": "确定", "control_type": "Button", "class_name": "TBtn"},
+        "locators": [
+          {"kind": "uia_props", "control_type": "Button", "name": {"value": "确定", "match": "eq"}},
+          {"kind": "ocr", "text": "确定", "match": "contains"},
+          {"kind": "relative_coord", "rx": 0.55, "ry": 0.6, "dpi": 96}
+        ],
+        "raw_coord": [1056, 624],
+        "confidence": "medium"
+      }
+    }
+  ]
+}

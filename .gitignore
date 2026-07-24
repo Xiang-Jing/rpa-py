@@ -1,0 +1,10 @@
+*.idea
+generated/
+recordings/
+__pycache__/
+.venv/
+var/
+/build/
+/dist/
+/release/
+flows/

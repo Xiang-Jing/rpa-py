@@ -1,0 +1,4 @@
+interface:
+  display_name: "RPA 流程优化助手"
+  short_description: "安全整理录制生成的 RPA 流程"
+  default_prompt: "使用 $rpa-flow-optimizer 分析这个录制流程，按当前录制内容改进参数、循环和表单处理，不要套用文档示例值。"

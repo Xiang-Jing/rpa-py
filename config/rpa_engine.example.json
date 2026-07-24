@@ -1,0 +1,20 @@
+{
+  "generated_dir": "generated",
+  "published_flows_dir": "flows",
+  "log_dir": "var/rpa_engine/logs",
+  "log_retention_days": 15,
+  "ocr": {
+    "backend": "wind",
+    "timeout_seconds": 15,
+    "wind": {
+      "url": "http://10.200.131.42/OCR/V2",
+      "app_id": "Wind.QC.AI.Interface",
+      "biz_id": "0000",
+      "app_link": "Wind.QC.AI.Interface"
+    },
+    "baidu": {
+      "api_key": "",
+      "secret_key": ""
+    }
+  }
+}
